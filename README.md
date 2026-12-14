@@ -2,6 +2,8 @@
 
 ReleaseRadar is a MERN application for monitoring GitHub repositories, Actions workflows, releases, deployments, and webhook notifications. It reads real GitHub data through the GitHub REST API and stores user-scoped records in MongoDB. It does not seed or fabricate repository activity.
 
+Source repository: https://github.com/rashijain214/ReleaseRadar
+
 > **Status:** Local setup and build are documented. GitHub OAuth/webhook live flows and a public deployment have not yet been verified. See [the audit](docs/PROJECT_AUDIT.md), [testing report](docs/TESTING_REPORT.md), and [security review](docs/SECURITY_REVIEW.md) for current evidence and limitations.
 
 ## Features
