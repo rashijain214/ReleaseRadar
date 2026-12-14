@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.sample
+!.env.example
+.copilot-azure/
+.DS_Store
+npm-debug.log*
